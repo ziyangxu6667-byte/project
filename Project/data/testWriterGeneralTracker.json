@@ -1,0 +1,14 @@
+{"books": [
+    {
+        "totalPages": 448,
+        "title": "Refactoring",
+        "currentPage": 300,
+        "isCompleted": false
+    },
+    {
+        "totalPages": 395,
+        "title": "Design Patterns",
+        "currentPage": 395,
+        "isCompleted": true
+    }
+]}

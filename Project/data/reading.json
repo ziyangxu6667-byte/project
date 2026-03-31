@@ -1,0 +1,14 @@
+{"books": [
+    {
+        "totalPages": 30,
+        "title": "a",
+        "currentPage": 0,
+        "isCompleted": false
+    },
+    {
+        "totalPages": 40,
+        "title": "b",
+        "currentPage": 40,
+        "isCompleted": true
+    }
+]}

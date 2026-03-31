@@ -1,0 +1,16 @@
+{
+  "books": [
+    {
+      "title": "Clean Code",
+      "totalPages": 464,
+      "currentPage": 120,
+      "isCompleted": false
+    },
+    {
+      "title": "Effective Java",
+      "totalPages": 416,
+      "currentPage": 416,
+      "isCompleted": true
+    }
+  ]
+}
